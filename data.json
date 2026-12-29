@@ -1,0 +1,20 @@
+{
+  "users": [],
+  "deposits": [],
+  "withdrawals": [],
+  "referralWithdrawals": [],
+  "referralRewards": [],
+  "referralCommissions": [],
+  "vip": [],
+  "passkeyVault": [],
+  "sessions": {},
+  "pushSubscriptions": {},
+  "settings": {
+    "referralRewardPerVip": 40,
+    "hourlyDemo": {
+      "enabled": false,
+      "lastRunAt": 0,
+      "nextRunAt": 0
+    }
+  }
+}
